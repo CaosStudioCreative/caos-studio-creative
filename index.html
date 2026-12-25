@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caos Studio Creative® | Soluciones Tecnológicas para Empresas</title>
+    <meta name="claude:search" content="Página web de empresa de Caos Studio Creative®: servicios de webs, aplicaciones y automatizaciones, caso de ejemplo, proceso y formulario de contacto. Fondo oscuro con acentos azul y cian.">
+    <meta name="description" content="Caos Studio Creative®: páginas web, aplicaciones a medida y automatizaciones para empresas.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='40' height='40' rx='11' fill='url(%23g)'/%3E%3Cpath d='M20 10l11 6-11 6-11-6zM9 21l11 6 11-6M9 26l11 6 11-6' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="antialiased selection:bg-brand-500/30 selection:text-brand-100">
+
+    <!-- 1. BARRA DE NAVEGACIÓN FIJA -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#inicio" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-500 to-cyan-500 flex items-center justify-center shadow-lg shadow-brand-500/25 group-hover:scale-105 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-layers w-5 h-5 text-white"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-sm sm:text-lg tracking-tight text-white leading-none whitespace-nowrap">Caos Studio <span class="text-brand-400">Creative®</span></span>
+                        <span class="text-[10px] uppercase tracking-widest text-slate-400 font-medium mt-1">Tech Solutions</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces Escritorio -->
+                <nav class="hidden lg:flex items-center gap-5 xl:gap-8 whitespace-nowrap text-sm font-medium text-slate-300">
+                    <a href="#inicio" class="hover:text-white transition-colors">Inicio</a>
+                    <a href="#servicios" class="hover:text-white transition-colors">Servicios</a>
+                    <a href="#casos" class="hover:text-white transition-colors">Casos de Éxito</a>
+                    <a href="#proceso" class="hover:text-white transition-colors">Proceso</a>
+                    <a href="#contacto" class="hover:text-white transition-colors">Contacto</a>
+                </nav>
+
+                <!-- Botón CTA + Menú Móvil -->
+                <div class="flex items-center gap-4">
+                    <a href="#contacto" class="hidden sm:inline-flex whitespace-nowrap items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold shadow-lg shadow-brand-600/25 transition-all hover:shadow-brand-500/40 active:scale-95">
+                        Pedir Presupuesto
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                    </a>
+                    
+                    <button id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors" aria-label="Abrir menú">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-menu w-6 h-6"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-white/5 bg-dark-950/95 backdrop-blur-xl px-4 pt-2 pb-6 space-y-2">
+            <a href="#inicio" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-white/5">Inicio</a>
+            <a href="#servicios" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-white/5">Servicios</a>
+            <a href="#casos" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-white/5">Casos de Éxito</a>
+            <a href="#proceso" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-white/5">Proceso</a>
+            <a href="#contacto" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-white/5">Contacto</a>
+            <div class="pt-2">
+                <a href="#contacto" class="mobile-link w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brand-600 text-white font-semibold shadow-lg shadow-brand-600/25">
+                    Pedir Presupuesto
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. SECCIÓN HERO -->
+    <section id="inicio" class="relative pt-32 pb-20 lg:pt-44 lg:pb-32 overflow-hidden bg-grid">
+        <!-- Resplandor ambiental -->
+        <div class="absolute inset-0 hero-glow pointer-events-none"></div>
+        <div class="absolute top-1/4 -left-32 w-96 h-96 bg-brand-600/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -right-32 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Columna Texto -->
+                <div class="lg:col-span-6 text-center lg:text-left reveal active">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/25 text-brand-300 text-xs font-semibold tracking-wide uppercase mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Ingeniería & Diseño para Empresas
+                    </div>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6">
+                        Tecnología a medida para <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 via-indigo-400 to-cyan-400">hacer crecer</span> tu empresa
+                    </h1>
+                    
+                    <p class="text-lg text-slate-400 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        En <strong class="text-slate-200 font-semibold">Caos Studio Creative®</strong> le hacemos la vida más fácil a tu negocio. Desarrollamos páginas web de alto rendimiento, aplicaciones funcionales y automatizaciones que ahorran tiempo y multiplican resultados.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#servicios" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold shadow-xl shadow-brand-600/25 transition-all flex items-center justify-center gap-2 active:scale-95">
+                            Ver soluciones
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-down-right w-4 h-4"><path d="m7 7 10 10"></path><path d="M17 7v10H7"></path></svg>
+                        </a>
+                        <a href="#contacto" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold transition-all flex items-center justify-center gap-2 active:scale-95">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-message-square w-4 h-4 text-brand-400"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg>
+                            Hablar con nosotros
+                        </a>
+                    </div>
+
+                    <!-- Indicadores de confianza rápidos -->
+                    <div class="mt-10 pt-8 border-t border-white/10 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="text-2xl font-bold text-white">Webs</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Para empresas</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-white">Apps</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Fáciles de usar</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-white">100%</p>
+                            <p class="text-xs text-slate-400 mt-0.5">Código a medida</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Visual (Mockup Dashboard Moderno) -->
+                <div class="lg:col-span-6 reveal delay-200 active">
+                    <div class="relative mx-auto max-w-lg lg:max-w-none animate-float">
+                        <!-- Borde brillante exterior -->
+                        <div class="absolute -inset-1 bg-gradient-to-r from-brand-500/40 via-cyan-500/30 to-indigo-500/40 rounded-3xl blur-lg opacity-60"></div>
+                        
+                        <!-- Contenedor Dashboard -->
+                        <div class="relative rounded-2xl bg-dark-900 border border-white/10 shadow-2xl overflow-hidden">
+                            <!-- Barra superior de ventana -->
+                            <div class="flex items-center justify-between px-4 py-3 bg-dark-800/80 border-b border-white/5">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+                                    <span class="w-3 h-3 rounded-full bg-amber-500/80"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                                </div>
+                                <div class="px-3 py-1 rounded-md bg-dark-950/60 border border-white/5 text-[11px] text-slate-400 font-mono flex items-center gap-1.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-lock w-3 h-3 text-emerald-400"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    Panel Caos Studio Creative®
+                                </div>
+                                <div class="w-10"></div>
+                            </div>
+
+                            <!-- Contenido del Dashboard -->
+                            <div class="p-5 sm:p-6 space-y-5">
+                                <!-- Cabecera interna -->
+                                <div class="flex items-center justify-between">
+                                    <div>
+                                        <p class="text-xs text-slate-400 font-medium">Panel de ejemplo</p>
+                                        <h3 class="text-lg font-bold text-white mt-0.5">Panel de Control Empresarial</h3>
+                                    </div>
+                                    <span class="px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-400 text-xs font-semibold flex items-center gap-1">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-trending-up w-3.5 h-3.5"><path d="M16 7h6v6"></path><path d="m22 7-8.5 8.5-5-5L2 17"></path></svg> Ejemplo
+                                    </span>
+                                </div>
+
+                                <!-- Tarjetas KPI internas -->
+                                <div class="grid grid-cols-2 gap-3 sm:gap-4">
+                                    <div class="p-4 rounded-xl bg-dark-800/60 border border-white/5">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs text-slate-400">Procesos Automatizados</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-zap w-4 h-4 text-amber-400"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"></path></svg>
+                                        </div>
+                                        <p class="text-2xl font-bold text-white">Activos</p>
+                                        <p class="text-[11px] text-emerald-400 mt-1">Menos trabajo manual</p>
+                                    </div>
+                                    <div class="p-4 rounded-xl bg-dark-800/60 border border-white/5">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs text-slate-400">Tiempo Ahorrado</span>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-clock w-4 h-4 text-cyan-400"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                                        </div>
+                                        <p class="text-2xl font-bold text-white">Cada día</p>
+                                        <p class="text-[11px] text-brand-400 mt-1">Para lo importante</p>
+                                    </div>
+                                </div>
+
+                                <!-- Gráfico de barras simulado con CSS -->
+                                <div class="p-4 rounded-xl bg-dark-800/60 border border-white/5">
+                                    <div class="flex items-center justify-between mb-4">
+                                        <span class="text-xs font-medium text-slate-300">Rendimiento de Aplicaciones</span>
+                                        <span class="text-[11px] text-slate-500">Ejemplo</span>
+                                    </div>
+                                    <div class="flex items-end justify-between gap-2 h-28 px-1">
+                                        <div class="w-full bg-brand-600/30 rounded-t-md hover:bg-brand-500 transition-colors" style="height: 45%"></div>
+                                        <div class="w-full bg-brand-600/40 rounded-t-md hover:bg-brand-500 transition-colors" style="height: 60%"></div>
+                                        <div class="w-full bg-brand-600/50 rounded-t-md hover:bg-brand-500 transition-colors" style="height: 52%"></div>
+                                        <div class="w-full bg-brand-500/70 rounded-t-md hover:bg-brand-400 transition-colors" style="height: 75%"></div>
+                                        <div class="w-full bg-brand-500/80 rounded-t-md hover:bg-brand-400 transition-colors" style="height: 68%"></div>
+                                        <div class="w-full bg-indigo-500 rounded-t-md hover:bg-indigo-400 transition-colors" style="height: 88%"></div>
+                                        <div class="w-full bg-gradient-to-t from-brand-500 to-cyan-400 rounded-t-md" style="height: 98%"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Estado de sistema -->
+                                <div class="flex items-center justify-between px-4 py-3 rounded-xl bg-brand-500/10 border border-brand-500/20">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 rounded-lg bg-brand-500/20 flex items-center justify-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-shield-check w-4 h-4 text-brand-400"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs font-semibold text-white">App Caos Studio Creative® v1.0</p>
+                                            <p class="text-[11px] text-slate-400">Todos los sistemas operando con normalidad</p>
+                                        </div>
+                                    </div>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN DE SERVICIOS -->
+    <section id="servicios" class="py-20 lg:py-28 relative border-t border-white/5 bg-dark-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado de sección -->
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-brand-400 font-semibold text-sm tracking-wider uppercase">Nuestras Soluciones</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">
+                    Servicios diseñados para simplificar y escalar tu negocio
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg">
+                    No hacemos tecnología por hacerla. Creamos herramientas digitales robustas, intuitivas y enfocadas 100% en resolver los problemas reales de tu empresa.
+                </p>
+            </div>
+
+            <!-- Grid de Tarjetas de Servicios -->
+            <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+                
+                <!-- Servicio 1 -->
+                <div class="glass-card rounded-2xl p-8 flex flex-col reveal">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-500/15 border border-brand-500/25 flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-globe w-7 h-7 text-brand-400"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Desarrollo Web Corporativo</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Páginas web a medida, ultrarrápidas y optimizadas para convertir visitantes en clientes. Diseño profesional adaptado a cualquier dispositivo móvil y preparado para posicionar en Google.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-300 border-t border-white/5 pt-5">
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Diseño 100% exclusivo y responsive
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Velocidad de carga y SEO técnico
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Integración con CRM y analítica
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="glass-card rounded-2xl p-8 flex flex-col relative overflow-hidden reveal delay-100">
+                    <div class="absolute top-0 right-0 px-3 py-1 bg-brand-600 text-[10px] font-bold uppercase tracking-wider text-white rounded-bl-xl">
+                        Más Demandado
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-cyan-500/15 border border-cyan-500/25 flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-smartphone w-7 h-7 text-cyan-400"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Aplicaciones a Medida</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Creamos aplicaciones web y móviles funcionales desde cero. Desde portales internos para empleados hasta plataformas completas para tus clientes finales, con total estabilidad.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-300 border-t border-white/5 pt-5">
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Apps multiplataforma (Web, iOS, Android)
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Experiencia de usuario (UX) intuitiva
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Arquitectura escalable y segura
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="glass-card rounded-2xl p-8 flex flex-col reveal delay-200">
+                    <div class="w-14 h-14 rounded-2xl bg-indigo-500/15 border border-indigo-500/25 flex items-center justify-center mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-cpu w-7 h-7 text-indigo-400"><path d="M12 20v2"></path><path d="M12 2v2"></path><path d="M17 20v2"></path><path d="M17 2v2"></path><path d="M2 12h2"></path><path d="M2 17h2"></path><path d="M2 7h2"></path><path d="M20 12h2"></path><path d="M20 17h2"></path><path d="M20 7h2"></path><path d="M7 20v2"></path><path d="M7 2v2"></path><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="8" y="8" width="8" height="8" rx="1"></rect></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Soluciones de Productividad</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+                        Digitalizamos y automatizamos tareas repetitivas para que tu equipo se centre en lo importante. Conectamos tus herramientas actuales para eliminar el trabajo manual innecesario.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-300 border-t border-white/5 pt-5">
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Automatización de flujos y reportes
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Paneles de gestión centralizados
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400 shrink-0"><circle cx="12" cy="12" r="10"></circle><path d="m16 9-5.5 5.5L8 12"></path></svg>
+                            Soporte continuo y mejoras evolutivas
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECCIÓN CASO DE ÉXITO DESTACADO -->
+    <section id="casos" class="py-20 lg:py-28 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-gradient-to-br from-dark-800 via-dark-900 to-brand-900/30 border border-white/10 p-6 sm:p-10 lg:p-14 shadow-2xl reveal">
+                <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    
+                    <!-- Información del Caso de Éxito -->
+                    <div class="lg:col-span-6 space-y-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-semibold uppercase tracking-wide">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-sparkles w-3.5 h-3.5"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>
+                            Caso de Éxito Recién Lanzado
+                        </div>
+                        
+                        <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight">
+                            Nuestra primera <span class="text-brand-400">App Funcional y a Medida</span> ya está marcando la diferencia
+                        </h2>
+                        
+                        <p class="text-slate-300 leading-relaxed">
+                            En Caos Studio Creative® predicamos con el ejemplo. Acabamos de lanzar nuestra primera aplicación propia diseñada bajo estándares corporativos: una interfaz espectacular, fluida, rápida y preparada para resolver flujos de trabajo complejos con un solo clic.
+                        </p>
+
+                        <!-- Métricas de Impacto Simulado -->
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
+                            <div class="p-4 rounded-xl bg-dark-950/60 border border-white/5">
+                                <p class="text-2xl sm:text-3xl font-extrabold text-brand-400">Fácil</p>
+                                <p class="text-xs text-slate-400 mt-1">Pensada para el día a día</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-dark-950/60 border border-white/5">
+                                <p class="text-2xl sm:text-3xl font-extrabold text-emerald-400">Flexible</p>
+                                <p class="text-xs text-slate-400 mt-1">Adaptada a cada empresa</p>
+                            </div>
+                            <div class="p-4 rounded-xl bg-dark-950/60 border border-white/5 col-span-2 sm:col-span-1">
+                                <p class="text-2xl sm:text-3xl font-extrabold text-cyan-400">Rápida</p>
+                                <p class="text-xs text-slate-400 mt-1">Todo a un clic</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4">
+                            <a href="#contacto" class="inline-flex items-center gap-2 text-brand-400 hover:text-brand-300 font-semibold transition-colors group">
+                                Quiero una aplicación así para mi empresa
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-right w-4 h-4 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Representación Visual de la App -->
+                    <div class="lg:col-span-6 flex justify-center">
+                        <div class="relative w-full max-w-sm">
+                            <!-- Brillo trasero -->
+                            <div class="absolute inset-0 bg-brand-500/20 blur-3xl rounded-full"></div>
+                            
+                            <!-- Marco de Smartphone / App -->
+                            <div class="relative rounded-[2.5rem] bg-dark-950 border-[6px] border-dark-700 shadow-2xl overflow-hidden p-4">
+                                <!-- Notch -->
+                                <div class="w-24 h-5 bg-dark-800 rounded-full mx-auto mb-5"></div>
+                                
+                                <!-- Pantalla App -->
+                                <div class="space-y-4">
+                                    <div class="flex items-center justify-between">
+                                        <div>
+                                            <p class="text-[10px] uppercase tracking-wider text-slate-400">App Caos Studio Creative®</p>
+                                            <h4 class="text-base font-bold text-white">Hola, Equipo 👋</h4>
+                                        </div>
+                                        <div class="w-9 h-9 rounded-full bg-brand-600/30 border border-brand-500/50 flex items-center justify-center">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-bell w-4 h-4 text-brand-300"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg>
+                                        </div>
+                                    </div>
+
+                                    <!-- Tarjeta principal dentro de la app -->
+                                    <div class="p-4 rounded-2xl bg-gradient-to-br from-brand-600 to-indigo-700 text-white shadow-lg">
+                                        <p class="text-xs text-brand-100">Estado del proyecto</p>
+                                        <div class="flex items-end justify-between mt-1">
+                                            <p class="text-2xl font-bold">Activo</p>
+                                            <span class="px-2 py-0.5 rounded-md bg-white/20 text-[10px] font-semibold">v1.0 Pro</span>
+                                        </div>
+                                        <div class="w-full bg-white/20 h-1.5 rounded-full mt-4 overflow-hidden">
+                                            <div class="bg-cyan-300 h-full rounded-full w-[92%]"></div>
+                                        </div>
+                                        <p class="text-[10px] text-brand-100 mt-1.5 text-right">En marcha</p>
+                                    </div>
+
+                                    <!-- Lista de tareas / módulos simulados -->
+                                    <div class="space-y-2.5 pt-1">
+                                        <div class="flex items-center justify-between p-3 rounded-xl bg-dark-800/80 border border-white/5">
+                                            <div class="flex items-center gap-3">
+                                                <div class="w-8 h-8 rounded-lg bg-emerald-500/15 flex items-center justify-center">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check w-4 h-4 text-emerald-400"><path d="M20 6 9 17l-5-5"></path></svg>
+                                                </div>
+                                                <div>
+                                                    <p class="text-xs font-semibold text-white">Sincronización Cloud</p>
+                                                    <p class="text-[10px] text-slate-400">Completada en tiempo real</p>
+                                                </div>
+                                            </div>
+                                            <span class="text-[10px] text-emerald-400 font-medium">OK</span>
+                                        </div>
+                                        <div class="flex items-center justify-between p-3 rounded-xl bg-dark-800/80 border border-white/5">
+                                            <div class="flex items-center gap-3">
+                                                <div class="w-8 h-8 rounded-lg bg-cyan-500/15 flex items-center justify-center">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-bar-chart-3 w-4 h-4 text-cyan-400"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+                                                </div>
+                                                <div>
+                                                    <p class="text-xs font-semibold text-white">Métricas de Negocio</p>
+                                                    <p class="text-[10px] text-slate-400">Actualizadas hace 2 min</p>
+                                                </div>
+                                            </div>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-chevron-right w-4 h-4 text-slate-500"><path d="m9 18 6-6-6-6"></path></svg>
+                                        </div>
+                                        <div class="flex items-center justify-between p-3 rounded-xl bg-dark-800/80 border border-white/5">
+                                            <div class="flex items-center gap-3">
+                                                <div class="w-8 h-8 rounded-lg bg-brand-500/15 flex items-center justify-center">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-users w-4 h-4 text-brand-400"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg>
+                                                </div>
+                                                <div>
+                                                    <p class="text-xs font-semibold text-white">Gestión de Clientes</p>
+                                                    <p class="text-[10px] text-slate-400">Acceso seguro multiusuario</p>
+                                                </div>
+                                            </div>
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-chevron-right w-4 h-4 text-slate-500"><path d="m9 18 6-6-6-6"></path></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Barra inferior móvil -->
+                                <div class="w-28 h-1 bg-white/20 rounded-full mx-auto mt-6"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SECCIÓN "CÓMO TRABAJAMOS" -->
+    <section id="proceso" class="py-20 lg:py-28 border-t border-white/5 bg-dark-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <span class="text-brand-400 font-semibold text-sm tracking-wider uppercase">Nuestro Proceso</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">
+                    De la idea a una solución funcionando en 4 pasos
+                </h2>
+                <p class="text-slate-400 text-base sm:text-lg">
+                    Trabajamos de forma transparente, ágil y cercana para que sepas en todo momento en qué punto está tu proyecto.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                <!-- Paso 1 -->
+                <div class="glass-card rounded-2xl p-6 relative reveal">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-4xl font-extrabold text-white/10">01</span>
+                        <div class="w-10 h-10 rounded-xl bg-brand-500/15 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-search w-5 h-5 text-brand-400"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Análisis</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Escuchamos tu necesidad, auditamos tus procesos actuales y definimos los objetivos claros de la solución.
+                    </p>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="glass-card rounded-2xl p-6 relative reveal delay-100">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-4xl font-extrabold text-white/10">02</span>
+                        <div class="w-10 h-10 rounded-xl bg-indigo-500/15 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-pen-tool w-5 h-5 text-indigo-400"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18"></path><path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z"></path><path d="m3 3 6.586 6.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Diseño</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Creamos prototipos visuales modernos e intuitivos para que veas y valides cómo funcionará tu web o app.
+                    </p>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="glass-card rounded-2xl p-6 relative reveal delay-200">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-4xl font-extrabold text-white/10">03</span>
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/15 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-code-2 w-5 h-5 text-cyan-400"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Desarrollo</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Programamos con tecnología actual, limpia y escalable, realizando pruebas constantes de rendimiento y seguridad.
+                    </p>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="glass-card rounded-2xl p-6 relative reveal delay-300">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-4xl font-extrabold text-white/10">04</span>
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/15 flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-rocket w-5 h-5 text-emerald-400"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"></path><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"></path></svg>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2">Lanzamiento</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Desplegamos tu proyecto, formamos a tu equipo si lo necesitas y te acompañamos con soporte técnico continuo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN CONTACTO Y FORMULARIO FUNCIONAL -->
+    <section id="contacto" class="py-20 lg:py-28 relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Información de Contacto -->
+                <div class="lg:col-span-5 reveal">
+                    <span class="text-brand-400 font-semibold text-sm tracking-wider uppercase">Contacto</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white mt-3 mb-4">
+                        ¿Listo para digitalizar y mejorar tu empresa?
+                    </h2>
+                    <p class="text-slate-400 text-base leading-relaxed mb-8">
+                        Cuéntanos brevemente qué tienes en mente. Te responderemos con una propuesta clara, sin compromiso y adaptada a las necesidades de tu negocio.
+                    </p>
+
+                    <div class="space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-brand-500/15 border border-brand-500/25 flex items-center justify-center shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-mail w-5 h-5 text-brand-400"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-white">Correo electrónico</p>
+                                <p id="dato-correo" class="text-sm text-slate-400 mt-0.5 break-all">Pendiente de añadir</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-cyan-500/15 border border-cyan-500/25 flex items-center justify-center shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-phone w-5 h-5 text-cyan-400"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-white">Teléfono / WhatsApp</p>
+                                <p id="dato-telefono" class="text-sm text-slate-400 mt-0.5">Pendiente de añadir</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-500/25 flex items-center justify-center shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-map-pin w-5 h-5 text-indigo-400"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-white">Ubicación</p>
+                                <p class="text-sm text-slate-400 mt-0.5">España · Proyectos remotos e internacionales</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario -->
+                <div class="lg:col-span-7 reveal delay-100">
+                    <div class="glass-card rounded-3xl p-6 sm:p-10">
+                        
+                        <!-- Mensaje de éxito (oculto por defecto) -->
+                        <div id="form-success" class="hidden text-center py-10 space-y-4">
+                            <div class="w-16 h-16 rounded-full bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center mx-auto">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle w-8 h-8 text-emerald-400"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg>
+                            </div>
+                            <h3 id="success-title" class="text-2xl font-bold text-white"></h3>
+                            <p id="success-text" class="text-slate-400 max-w-md mx-auto"></p>
+                            <button type="button" id="reset-form-btn" class="mt-4 px-6 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white text-sm font-semibold transition-colors">
+                                Enviar otro mensaje
+                            </button>
+                        </div>
+
+                        <!-- Formulario real -->
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-slate-300 mb-2">Nombre completo *</label>
+                                    <input type="text" id="name" required placeholder="Ej. Carlos Martínez" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="company" class="block text-sm font-medium text-slate-300 mb-2">Empresa</label>
+                                    <input type="text" id="company" placeholder="Nombre de tu negocio" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-slate-300 mb-2">Correo electrónico *</label>
+                                    <input type="email" id="email" required placeholder="carlos@tuempresa.com" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors">
+                                </div>
+                                <div>
+                                    <label for="service" class="block text-sm font-medium text-slate-300 mb-2">¿Qué necesitas?</label>
+                                    <select id="service" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-white/10 text-white focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors">
+                                        <option value="web" class="bg-dark-900">Desarrollo Web Corporativo</option>
+                                        <option value="app" class="bg-dark-900">Aplicación a Medida</option>
+                                        <option value="automatizacion" class="bg-dark-900">Automatización / Productividad</option>
+                                        <option value="otro" class="bg-dark-900">Consultoría u otro proyecto</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-slate-300 mb-2">Cuéntanos sobre tu proyecto *</label>
+                                <textarea id="message" rows="4" required placeholder="¿Qué problema te gustaría resolver o qué idea quieres desarrollar?" class="w-full px-4 py-3 rounded-xl bg-dark-950/70 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-colors resize-none"></textarea>
+                            </div>
+
+                            <button type="submit" id="submit-btn" class="w-full py-3.5 px-6 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold shadow-lg shadow-brand-600/25 transition-all flex items-center justify-center gap-2 active:scale-[0.99]">
+                                <span>Solicitar presupuesto sin compromiso</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-send w-4 h-4"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"></path><path d="M20.7 3.3 9.34 14.66"></path></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER PROFESIONAL -->
+    <footer class="border-t border-white/10 bg-dark-950 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <!-- Logo Footer -->
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-cyan-500 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-layers w-4 h-4 text-white"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"></path><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path></svg>
+                    </div>
+                    <span class="font-bold text-white tracking-tight">Caos Studio <span class="text-brand-400">Creative®</span></span>
+                </div>
+
+                <!-- Enlaces rápidos -->
+                <div class="flex flex-wrap justify-center gap-6 text-sm text-slate-400">
+                    <a href="#inicio" class="hover:text-white transition-colors">Inicio</a>
+                    <a href="#servicios" class="hover:text-white transition-colors">Servicios</a>
+                    <a href="#casos" class="hover:text-white transition-colors">Casos de Éxito</a>
+                    <a href="#proceso" class="hover:text-white transition-colors">Proceso</a>
+                    <a href="#contacto" class="hover:text-white transition-colors">Contacto</a>
+                </div>
+
+                <!-- Copyright -->
+                <p class="text-xs text-slate-500 text-center md:text-right">
+                    © <span id="year"></span> Caos Studio Creative®. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT: Iconos, Menú Móvil, Scroll Reveal y Formulario -->
+    <script src="datos.js"></script>
+    <script src="pagina.js"></script>
+</body>
+</html>
